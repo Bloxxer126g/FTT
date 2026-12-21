@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    background-color: hsl(245, 100%, 95%);
+    height: 10vh;
+    width: 100%;
+    padding: 10px;
+}
