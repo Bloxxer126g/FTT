@@ -2,8 +2,8 @@ export async function POST(request) {
     request = await request.json()
     console.log(request)
 
-    username = request.username
-    password = request.password
+    let username = request.username
+    let password = request.password
 
     const url = new URL("https://qwwxjxsfcomnetognqai.supabase.co/rest/v1/speedrun-users")
     url.searchParams.set("select", "password, verifkey")

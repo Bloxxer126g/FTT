@@ -25,7 +25,7 @@ async function Login(Username, Password) {
     }
     verifkey = await response.json()
     verifkey = verifkey.body
-    document.cookie = "do-not-share="+verifkey+";max-age=31536000"
+    document.cookie = "do-not-share="+verifkey+";max-age=31536000; path=/"
     document.getElementById("status").innerHTML = "logged in"
 }
 
