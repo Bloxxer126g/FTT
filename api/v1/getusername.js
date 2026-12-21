@@ -11,7 +11,7 @@ export async function GET(request) {
 
     const url = new URL("https://qwwxjxsfcomnetognqai.supabase.co/rest/v1/speedrun-users")
     url.searchParams.set("select", "username")
-    url.searchParams.set("username", `eq.${verifcode}`)
+    url.searchParams.set("verifcode", `eq.${verifcode}`)
 
     let response
 

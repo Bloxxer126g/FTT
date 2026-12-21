@@ -1,3 +1,5 @@
+let UserID = 1
+
 async function CreateAccount(Username, Password) {
     document.getElementById("status").innerHTML = "creating account"
     response = await fetch("/api/v1/createaccount.js",{

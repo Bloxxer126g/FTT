@@ -6,7 +6,7 @@
     <title>FastestTimeTo...</title>
 
     <script src="/main.js" defer></script>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
     <div id="topbar">
@@ -15,7 +15,8 @@
         </section>
         <section id="right">
             <button id="login" onclick="location.href='/routes/login'">log in</button>
-            <button id="profile" style="display: none;">profile</button>
+            <button id="profile" style="display: none;" onclick="location.href='/routes/users?id='+UserID">profile</button>
+            <button id="home" onclick="location.href='/'">home</button>
         </section>
     </div>
 </body>

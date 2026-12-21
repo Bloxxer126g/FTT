@@ -1,5 +1,6 @@
 export async function POST(request) {
     request = await request.json()
+    console.log(request)
 
     username = request.username
     password = request.password
