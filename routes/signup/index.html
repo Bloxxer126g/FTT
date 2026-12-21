@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup screen</title>
+    <script src="/main.js" defer></script>
+</head>
+<body>
+    <h1>signup screen</h1>
+    <!--    nav -->
+    <button onclick="location.href='/routes/signup'">create account</button>
+    <button onclick="location.href='/routes/login'">login</button>
+    <button onclick="location.href='/'">home</button>
+
+    <hr>
+
+    <input type="text" placeholder="username" id="usr">
+    <input type="password" placeholder="password" id="pswrd">
+    <button id="go" onclick="CreateAccount(document.getElementById('usr').value, document.getElementById('pswrd').value)">create account</button>
+
+    <h2 id="status"></h2>
+</body>
+</html>

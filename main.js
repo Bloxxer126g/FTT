@@ -1,11 +1,14 @@
 async function CreateAccount(Username, Password) {
+    document.getElementById("status").innerHTML = "creating account"
     response = await fetch("/api/v1/createaccount.js",{
         method: "POST",
         body: JSON.stringify({"username": Username, "password": Password})
     })
     if (!response.ok) {
+        document.getElementById("status").innerHTML = "username is already taken or password is too short"
         return false
     }
+    document.getElementById("status").innerHTML = "created successfully!"
 }
 
 async function Login(Username, Password) {
